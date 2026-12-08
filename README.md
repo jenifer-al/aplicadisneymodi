@@ -1,2 +1,2 @@
-# aplicadisneymodi
-aplicación Disney ultima modificación
+# appi-disne-similar
+Ejercicio puntuable imitando a la appi disney

@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="es" class="">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Mouse+Memoirs&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    };
+  </script>
+
+
+  <title>Galería Disney</title>
+
+  <style>
+    .font-disney {
+      font-family: 'Mouse Memoirs', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen transition-colors duration-300 overflow-x-hidden pb-10
+  bg-gradient-to-b from-[#061e57] via-[#0553a6] to-[#00d0c6]
+text-white
+dark:from-gray-900 dark:via-slate-900 dark:to-black">
+
+
+  <!-- ================= HEADER ================= -->
+
+  <header
+
+class="
+
+w-[94%]
+sm:w-[95%]
+max-w-[1800px]
+
+mx-auto
+mt-3
+mb-6
+sm:mb-8
+
+rounded-2xl
+sm:rounded-3xl
+
+border-[5px]
+sm:border-8
+border-transparent
+
+flex
+flex-col
+lg:flex-row
+
+items-center
+justify-between
+
+gap-3
+sm:gap-5
+lg:gap-6
+
+px-3
+sm:px-6
+lg:px-8
+xl:px-10
+
+py-3
+sm:py-5
+lg:py-6
+xl:py-8
+
+bg-white
+
+"
+
+style="
+background:
+linear-gradient(#061e57,#0553a6) padding-box,
+linear-gradient(90deg,#00c6ff,#00ffb3,#0072ff) border-box;
+">
+
+
+
+
+<img
+
+src="imagenes/castillooo.png"
+
+alt="Castillo Disney"
+
+class="
+
+w-16
+min-[360px]:w-20
+sm:w-24
+md:w-28
+lg:w-32
+xl:w-40
+2xl:w-44
+
+h-auto
+
+shrink-0
+
+">
+
+
+<h1
+
+class="
+
+font-disney
+
+text-center
+
+text-3xl
+min-[360px]:text-4xl
+sm:text-5xl
+md:text-6xl
+lg:text-6xl
+xl:text-7xl
+2xl:text-8xl
+
+leading-none
+tracking-wide
+uppercase
+italic
+
+text-white
+
+drop-shadow-[0_4px_4px_rgba(0,0,0,.9)]
+sm:drop-shadow-[0_6px_6px_rgba(0,0,0,.9)]
+
+flex-1
+
+">
+
+
+API DISNEY
+
+</h1>
+
+
+
+<div
+
+class="
+
+flex
+
+flex-row
+flex-wrap
+sm:flex-nowrap
+
+gap-2
+sm:gap-3
+
+w-full
+sm:w-auto
+
+justify-center
+shrink-0
+
+">
+
+
+
+
+<button
+id="tema"
+type="button"
+
+class="
+border-[2.5px]
+sm:border-[3px]
+border-transparent
+
+rounded-xl
+sm:rounded-2xl
+
+px-3
+py-1.5
+sm:px-4
+sm:py-2
+
+flex
+items-center
+justify-center
+gap-1.5
+sm:gap-2
+
+text-white
+font-bold
+text-xs
+sm:text-sm
+xl:text-base
+
+transition
+hover:scale-105
+flex-1
+sm:flex-initial
+"
+
+style="
+background:
+linear-gradient(#061e57,#0553a6) padding-box,
+linear-gradient(90deg,#00c6ff,#00ffb3,#0072ff) border-box;
+"
+>
+
+
+
+
+ <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 sm:w-6 sm:h-6 text-yellow-400 shrink-0" viewBox="0 0 24 24">
+        <title>moon-filled</title>
+
+        <g fill="#FFD700">
+          <path fill-opacity="0" stroke="#FFD700" stroke-dasharray="56" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" d="M7 6c0 6.08 4.92 11 11 11c0.53 0 1.05-0.04 1.56-0.11c-1.61 2.47-4.39 4.11-7.56 4.11c-4.97 0-9-4.03-9-9c0-3.17
+                   1.64-5.95 4.11-7.56c-0.07 0.51-0.11 1.03-0.11 1.56Z">
+            <animate fill="freeze" attributeName="stroke-dashoffset" dur="0.6s" values="56;0" />
+            <animate fill="freeze" attributeName="fill-opacity" begin="0.7s" dur="0.4s" to="1" />
+          </path>
+
+          <path
+            d="M15.22 6.03l2.53-1.94l-3.19-0.09l-1.06-3l-1.06 3l-3.19 0.09l2.53 1.94l-0.91 3.06l2.63-1.81l2.63 1.81l-0.91-3.06Z"
+            opacity="0">
+            <animate fill="freeze" attributeName="opacity" begin="1.2s" dur="0.4s" to="1" />
+          </path>
+
+          <path
+            d="M19.61 12.25l1.64-1.25l-2.06-0.05l-0.69-1.95l-0.69 1.95l-2.06 0.05l1.64 1.25l-0.59 1.98l1.7-1.17l1.7 1.17l-0.59-1.98Z"
+            opacity="0">
+            <animate fill="freeze" attributeName="opacity" begin="1.6s" dur="0.4s" to="1" />
+          </path>
+        </g>
+      </svg>
+
+
+
+<h4 class="hidden sm:block font-bold whitespace-nowrap">
+DARK/LIGHT
+</h4>
+
+
+ <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 sm:w-6 sm:h-6 text-yellow-400 shrink-0" width="1em" height="1em"
+        viewBox="0 0 24 24">
+        <title xmlns="">
+          sunny-filled-loop</title>
+        <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+          <path fill="currentColor" fill-opacity="0" stroke-dasharray="34" d="M12 7c2.76 0 5 2.24 5 5c0 2.76 -2.24 5 -5 5c-2.76
+           0 -5 -2.24 -5 -5c0 -2.76 2.24 -5 5 -5Z">
+            <animate fill="freeze" attributeName="stroke-dashoffset" dur="0.4s" values="34;0" />
+            <animate fill="freeze" attributeName="fill-opacity" begin="0.5s" dur="0.4s" to="1" />
+          </path>
+          <g fill="none">
+            <path d="M12 21v1M21 12h1M12 3v-1M3 12h-1" opacity="0">
+              <animateTransform attributeName="transform" dur="30s" repeatCount="indefinite" type="rotate"
+                values="0 12 12;360 12 12" />
+              <set fill="freeze" attributeName="opacity" begin="1s" to="1" />
+              <animate fill="freeze" attributeName="d" begin="1s" dur="0.2s" values="M12 19v1M19 12h1M12
+                5v-1M5 12h-1;M12 21v1M21 12h1M12 3v-1M3 12h-1" />
+            </path>
+            <path d="M18.5 18.5l0.5 0.5M18.5 5.5l0.5 -0.5M5.5 5.5l-0.5
+                 -0.5M5.5 18.5l-0.5 0.5" opacity="0">
+              <animateTransform attributeName="transform" dur="30s" repeatCount="indefinite" type="rotate"
+                values="0 12 12;360 12 12" />
+              <set fill="freeze" attributeName="opacity" begin="1.2s" to="1" />
+              <animate fill="freeze" attributeName="d" begin="1.2s" dur="0.2s" values="M17 17l0.5 0.5M17 7l0.5 -0.5M7 7l-0.5
+                   -0.5M7 17l-0.5 0.5;M18.5 18.5l0.5 0.5M18.5 5.5l0.5 -0.5M5.5 5.5l-0.5 -0.5M5.5 18.5l-0.5 0.5" />
+            </path>
+          </g>
+        </g>
+      </svg>
+
+
+
+</button>
+
+
+
+
+<!-- BOTON LISTA -->
+
+  <button
+id="datos"
+type="button"
+
+class="
+border-[2.5px]
+sm:border-[3px]
+border-transparent
+
+rounded-xl
+sm:rounded-2xl
+
+px-3
+py-1.5
+sm:px-4
+sm:py-2
+
+flex
+items-center
+justify-center
+gap-1.5
+sm:gap-2
+
+text-white
+font-bold
+text-xs
+sm:text-sm
+xl:text-base
+
+transition
+hover:scale-105
+flex-1
+sm:flex-initial
+"
+
+style="
+background:
+linear-gradient(#061e57,#0553a6) padding-box,
+linear-gradient(90deg,#00c6ff,#00ffb3,#0072ff) border-box;
+"
+>
+
+
+
+<!-- TU SVG LISTA -->
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 sm:w-6 sm:h-6 text-yellow-400 shrink-0" width="1em" height="1em"
+        viewBox="0 0 24 24">
+        <title xmlns="">list</title>
+        <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+          <path stroke-dasharray="4" d="M4 5h0.01">
+            <animate fill="freeze" attributeName="stroke-dashoffset" dur="0.2s" values="4;0" />
+          </path>
+          <path stroke-dasharray="14" stroke-dashoffset="14" d="M8 5h12">
+            <animate fill="freeze" attributeName="stroke-dashoffset" begin="0.1s" dur="0.2s" to="0" />
+          </path>
+          <path stroke-dasharray="4" stroke-dashoffset="4" d="M4 10h0.01">
+            <animate fill="freeze" attributeName="stroke-dashoffset" begin="0.3s" dur="0.2s" to="0" />
+          </path>
+          <path stroke-dasharray="14" stroke-dashoffset="14" d="M8 10h12">
+            <animate fill="freeze" attributeName="stroke-dashoffset" begin="0.4s" dur="0.2s" to="0" />
+          </path>
+          <path stroke-dasharray="4" stroke-dashoffset="4" d="M4 15h0.01">
+            <animate fill="freeze" attributeName="stroke-dashoffset" begin="0.6s" dur="0.2s" to="0" />
+          </path>
+          <path stroke-dasharray="14" stroke-dashoffset="14" d="M8 15h12">
+            <animate fill="freeze" attributeName="stroke-dashoffset" begin="0.7s" dur="0.2s" to="0" />
+          </path>
+          <path stroke-dasharray="4" stroke-dashoffset="4" d="M4 20h0.01">
+            <animate fill="freeze" attributeName="stroke-dashoffset" begin="0.9s" dur="0.2s" to="0" />
+          </path>
+          <path stroke-dasharray="14" stroke-dashoffset="14" d="M8 20h12">
+            <animate fill="freeze" attributeName="stroke-dashoffset" begin="1s" dur="0.2s" to="0" />
+          </path>
+        </g>
+      </svg>
+
+
+
+<h4 class="hidden sm:block font-bold whitespace-nowrap">
+LISTA/CUADRÍCULA
+</h4>
+
+ <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 sm:w-6 sm:h-6 text-yellow-400 shrink-0" width="1em" height="1em"
+        viewBox="0 0 24 24">
+        <title xmlns="">grid-3-filled</title>
+        <g fill="currentColor" fill-opacity="0" stroke="currentColor" stroke-dasharray="12" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M3.5 5c0 -0.83 0.67
+    -1.5 1.5 -1.5c0.83 0 1.5 0.67 1.5 1.5c0 0.83 -0.67 1.5 -1.5 1.5c-0.83 0 -1.5 -0.67 -1.5 -1.5ZM10.5 5c0 -0.83 0.67 -1.5 1.5 -1.5c0.83
+     0 1.5 0.67 1.5 1.5c0 0.83 -0.67 1.5 -1.5 1.5c-0.83 0 -1.5 -0.67 -1.5 -1.5ZM17.5 5c0 -0.83 0.67 -1.5 1.5 -1.5c0.83 0 1.5 0.67 1.5 1.5c0
+      0.83 -0.67 1.5 -1.5 1.5c-0.83 0 -1.5 -0.67 -1.5 -1.5Z">
+            <animate fill="freeze" attributeName="stroke-dashoffset" dur="0.2s" values="12;0" />
+            <animate fill="freeze" attributeName="fill-opacity" begin="0.6s" dur="0.4s" to="1" />
+          </path>
+          <path stroke-dashoffset="12" d="M3.5 12c0 -0.83 0.67 -1.5 1.5 -1.5c0.83 0 1.5 0.67 1.5 1.5c0 0.83 -0.67 1.5 -1.5 1.5c-0.83
+           0 -1.5 -0.67 -1.5 -1.5ZM10.5 
+       12c0 -0.83 0.67 -1.5 1.5 -1.5c0.83 0 1.5 0.67 1.5 1.5c0 0.83 -0.67 1.5 -1.5 1.5c-0.83 0 -1.5 -0.67 -1.5 -1.5ZM17.5 12c0 -0.83 0.67
+        -1.5 1.5 -1.5c0.83 0 1.5 0.67 1.5 1.5c0 0.83 -0.67 1.5 -1.5 1.5c-0.83 0 -1.5 -0.67 -1.5 -1.5Z">
+            <animate fill="freeze" attributeName="stroke-dashoffset" begin="0.2s" dur="0.2s" to="0" />
+            <animate fill="freeze" attributeName="fill-opacity" begin="1.1s" dur="0.4s" to="1" />
+          </path>
+          <path stroke-dashoffset="12" d="M3.5 19c0 -0.83 0.67 -1.5 1.5 -1.5c0.83 0 1.5
+           0.67 1.5 1.5c0 0.83 -0.67 1.5 -1.5 1.5c-0.83 0 -1.5 -0.67 -1.5 -1.5ZM10.5 19c0 -0.83 0.67 -1.5 1.5 -1.5c0.83 0 1.5 0.67
+            1.5 1.5c0 0.83 -0.67 1.5 -1.5 1.5c-0.83 0 -1.5 -0.67 -1.5 -1.5ZM17.5 19c0 -0.83 0.67 -1.5 1.5 -1.5c0.83 0 1.5 0.67 1.5 1.5c0 0.83
+             -0.67 1.5 -1.5 1.5c-0.83 0 -1.5 -0.67 -1.5 -1.5Z">
+            <animate fill="freeze" attributeName="stroke-dashoffset" begin="0.4s" dur="0.2s" to="0" />
+            <animate fill="freeze" attributeName="fill-opacity" begin="1.6s" dur="0.4s" to="1" />
+          </path>
+        </g>
+      </svg>
+
+
+
+
+</button>
+
+</div>
+
+</header>
+
+  <div
+  class="bg-[url(imagenes/retulo.png)]
+  bg-center
+  bg-no-repeat
+  bg-[length:100%_100%]
+  rounded-2xl
+  sm:rounded-3xl
+
+  w-[94%]
+  sm:w-[95%]
+  max-w-[1800px]
+
+  mx-auto
+  mt-3
+  mb-6
+  sm:mb-10
+
+  py-6
+  min-[360px]:py-8
+  sm:py-10
+  md:py-12
+  lg:py-16
+  xl:py-20
+  2xl:py-28">
+</div>
+  
+  <!-- ================= LOGO ================= -->
+ 
+  <div
+class="
+
+bg-[url(imagenes/disney.gif)]
+bg-no-repeat
+bg-center
+bg-[length:100%_100%]
+
+w-36
+min-[360px]:w-44
+sm:w-56
+md:w-64
+lg:w-80
+xl:w-[460px]
+2xl:w-[520px]
+
+mx-auto
+
+aspect-video
+
+mb-6
+
+">
+</div>
+
+<nav
+id="nav-personajes"
+
+class="
+
+grid
+
+grid-cols-1
+min-[360px]:grid-cols-2
+sm:grid-cols-3
+md:grid-cols-4
+lg:grid-cols-5
+2xl:grid-cols-6
+
+gap-2
+sm:gap-3
+
+my-6
+
+px-2
+sm:px-4
+
+w-[94%]
+sm:w-[95%]
+max-w-[1800px]
+
+mx-auto
+
+min-h-[180px]
+
+">
+
+</nav>
+
+<dialog
+id="dialog"
+class="
+w-[94%]
+sm:w-[90%]
+max-w-3xl
+
+rounded-2xl
+
+p-4
+sm:p-6
+
+backdrop:bg-black/70
+">
+
+<div class="flex justify-end mb-3 sm:mb-4">
+<button
+id="cerrar-dialog"
+class="
+border
+rounded-lg
+px-3
+py-1.5
+sm:py-2
+text-sm
+sm:text-base
+">
+✖ Cerrar
+</button>
+</div>
+
+<img
+id="detalle-imagen"
+alt="Personaje Disney"
+
+class="
+w-full
+
+max-h-[200px]
+min-[360px]:max-h-[250px]
+sm:max-h-[350px]
+md:max-h-[450px]
+
+object-contain
+
+rounded-xl
+
+mb-4
+sm:mb-6
+">
+
+<h2
+id="detalle-nombre"
+
+class="
+text-xl
+min-[360px]:text-2xl
+sm:text-3xl
+md:text-4xl
+
+font-bold
+
+text-blue-900
+
+mb-4
+sm:mb-5
+break-words
+">
+</h2>
+
+<p class="mb-2 sm:mb-3 text-sm sm:text-base break-words">
+<strong>Películas:</strong>
+<span id="detalle-peliculas"></span>
+</p>
+
+<p class="mb-2 sm:mb-3 text-sm sm:text-base break-words">
+<strong>Series:</strong>
+<span id="detalle-series"></span>
+</p>
+
+<p class="mb-2 sm:mb-3 text-sm sm:text-base break-words">
+<strong>Videojuegos:</strong>
+<span id="detalle-juegos"></span>
+</p>
+
+</dialog>
+
+ 
+ 
+
+
+
+  <!-- ================= MAIN ================= -->
+  <main class="mt-6 sm:mt-10">
+
+    <div
+
+  class="
+
+  w-[94%]
+  sm:w-[95%]
+
+  max-w-[1800px]
+
+  mx-auto
+
+  px-1
+  sm:px-4
+  md:px-6
+
+">
+
+
+
+
+      <!-- ================= GALERÍA ================= -->
+
+      <section id="contenedor-lista"
+         class="hidden w-full max-w-[1800px] mx-auto px-2 sm:px-4 my-6 overflow-x-auto">
+      </section>
+
+      
+     <section id="contenedor-galeria" class="border rounded-2xl p-3 sm:p-5 lg:p-6">
+
+      <h2 id="titulo-galeria"
+          class="text-2xl min-[360px]:text-3xl sm:text-4xl xl:text-5xl text-center font-disney mb-5 sm:mb-6">
+          Galería de Personajes Disney
+    </h2>
+
+       <div
+
+      id="galeria"
+
+      class="
+
+        grid
+
+      grid-cols-1
+      sm:grid-cols-2
+      md:grid-cols-3
+      lg:grid-cols-4
+      2xl:grid-cols-5
+
+        gap-4
+        sm:gap-6
+
+          ">
+
+        </div>
+
+   </section>
+
+
+
+      <!-- ================= BOTONES ================= -->
+      <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-10 mt-6 sm:mt-8">
+
+        <button
+        id="anterior"
+        class="
+        w-full
+        sm:w-48
+          border
+        rounded-xl
+          py-2.5
+          sm:py-3
+          text-sm
+          sm:text-base
+        transition">
+
+          ⬅ Anterior
+        </button>
+
+        <button
+        id="siguiente"
+        class="
+        w-full
+        sm:w-48
+        border
+        rounded-xl
+          py-2.5
+          sm:py-3
+          text-sm
+          sm:text-base
+        transition">
+
+          Siguiente ➡
+        </button>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <script src="js/api.js"></script>
+
+</body>
+
+</html>
